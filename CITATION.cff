@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "Edafix Perú: Offline-First Agronomic Decision Support System for Coffee (Coffea arabica) and Cacao (Theobroma cacao) Fertilization"
+message: "If you use this software or its agronomic calculation engine in your research, please cite it using these metadata."
+type: software
+authors:
+  - family-names: "Pizango"
+    given-names: "José Carlos"
+    email: "pizangojosec@gmail.com"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"  # <-- Completar con ORCID oficial antes de enviar a la revista
+    # affiliation: "Universidad / Institución"         # <-- Completar afiliación institucional
+repository-code: "https://github.com/joscar05-c/suelos_fullstack"
+url: "https://github.com/joscar05-c/suelos_fullstack"
+abstract: >-
+  Edafix Perú is a zero-server-cost, offline-first mobile and progressive web
+  agronomic decision support system designed for soil laboratory analysis
+  interpretation and precision fertilization planning in Coffea arabica and
+  Theobroma cacao crops. Built on Clean Architecture principles, it decouples a
+  pure deterministic TypeScript calculation engine featuring a multi-element
+  stoichiometric cascading fertilization algorithm, immutable JSONB scientific
+  snapshots, and deferred offline-to-cloud synchronization via Supabase
+  PostgreSQL and Firebase Phone Authentication.
+keywords:
+  - precision agriculture
+  - offline-first architecture
+  - soil fertility analysis
+  - Coffea arabica
+  - Theobroma cacao
+  - agronomic decision support system
+  - mobile application
+  - clean architecture
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-24"
